@@ -3,10 +3,13 @@ Download mp3 of every video of playlist from youtube url
 
 First, clone the repository and go to the directory you downloaded
 
-Run:
-`pip3 install pytube`
+This tool uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) and requires
+[ffmpeg](https://ffmpeg.org/) installed for mp3 conversion (e.g. `brew install ffmpeg`).
+
+Install the dependencies:
+`pip3 install -r requirements.txt`
 or:
-`pip install pytube`
+`pip install -r requirements.txt`
 
 And run the main.py file:
 `python3 main.py`
